@@ -8,13 +8,13 @@
 [![Видео](https://github.com/dbprof/fibo-clock/blob/main/video.png)](https://youtu.be/IcRfJtk7yhI)
 
 Для сборки использовались элементы:
-* 1 х Управляемая черная светодиодная лента WS2812B - https://ru.aliexpress.com/item/32243084800.html
-* 1 х Arduino NANO - https://ru.aliexpress.com/item/32989224656.html
-* 1 х Сенсорная кнопка TTP223 - https://ru.aliexpress.com/item/32788526867.html
-* 1 х Коробка распределительная из LeroyMerlin - https://leroymerlin.ru/product/korobka-raspredelitelnaya-ekoplast-90h42h50-mm-cvet-seryy-12464419/
-* 1 х Блок питания с разъемом 5В 3А - https://ru.aliexpress.com/item/4000054780623.html
-* 1 х Выключатель - https://ru.aliexpress.com/item/32788154698.html
-* 50 х Линза на светодиод (пока нет на видео, т.к. не доехали из Китая) - https://ru.aliexpress.com/item/32950445493.html
+* 1 х Управляемая белая светодиодная лента WS2812B - 
+* 1 х Модуль управления ESP8266 NodeMcu v3 ch340 - https://aliexpress.ru/item/32779189539.html
+* 1 х Коробка распределительная из LeroyMerlin - https://leroymerlin.ru/product/korobka-raspredelitelnaya-kruglaya-ekoplast-80h40-mm-cvet-seryy-12464355/
+* 1 х Клейкая лента алюминиевая из LeroyMerlin - https://leroymerlin.ru/product/kleykaya-lenta-alyuminievaya-izobond-82333112/
+* 1 х Рамка для фотографий и картин из IKEA - https://www.ikea.com/ru/ru/p/ribba-ribba-rama-belyy-20381541/
+* 1 х Прецизионный модуль импульсного источника питания 5 в 1 а 5 Вт - https://ru.aliexpress.com/item/32243084800.html
+* 1 х Шнур с проходным выключателем и вилкой - https://leroymerlin.ru/product/shnur-s-prohodnym-vyklyuchatelem-1-8-m-cvet-belyy-11436459/
 
 Схема подключения:
 ![Схема подключения](https://github.com/dbprof/chrismas-lights/blob/master/schema.png)
