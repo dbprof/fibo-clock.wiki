@@ -1,6 +1,6 @@
 # FIBONACCI CLOCK
 Сделал Часы Фибоначчи на ESP8266 с применением светодиодной ленты WS2812
-[![Видео](https://github.com/dbprof/chrismas-lights/blob/master/video.png)](Часы Фибоначчи на ESP8266)
+[![Видео](https://github.com/dbprof/fibo-clock/blob/master/video.png)](https://youtu.be/IcRfJtk7yhI)
 
 Для сборки использовались элементы:
 * 1 х Управляемая черная светодиодная лента WS2812B - https://ru.aliexpress.com/item/32243084800.html
