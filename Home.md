@@ -8,7 +8,7 @@
 [![Видео](https://github.com/dbprof/fibo-clock/blob/main/video.png)](https://youtu.be/IcRfJtk7yhI)
 
 Для сборки использовались элементы:
-* 1 х Управляемая белая светодиодная лента WS2812B - 
+* 1 х Управляемая белая светодиодная лента WS2812B (2m 30 IP30 WS2812B White PCB) - https://aliexpress.ru/item/2036819167.html
 * 1 х Модуль управления ESP8266 NodeMcu v3 ch340 - https://aliexpress.ru/item/32779189539.html
 * 1 х Коробка распределительная из LeroyMerlin - https://leroymerlin.ru/product/korobka-raspredelitelnaya-kruglaya-ekoplast-80h40-mm-cvet-seryy-12464355/
 * 1 х Клейкая лента алюминиевая из LeroyMerlin - https://leroymerlin.ru/product/kleykaya-lenta-alyuminievaya-izobond-82333112/
