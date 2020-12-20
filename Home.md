@@ -17,7 +17,7 @@
 * 1 х Шнур с проходным выключателем и вилкой - https://leroymerlin.ru/product/shnur-s-prohodnym-vyklyuchatelem-1-8-m-cvet-belyy-11436459/
 
 Схема подключения:
-![Схема подключения](https://github.com/dbprof/fibo-clock/blob/master/schema.png)
+![Схема подключения](https://github.com/dbprof/fibo-clock/blob/main/schema.png)
 
 Видео по сборке:
 [![Видео](https://github.com/dbprof/fibo-clock/blob/master/video2.png)](https://youtu.be/R4cUnKBIF1w)
